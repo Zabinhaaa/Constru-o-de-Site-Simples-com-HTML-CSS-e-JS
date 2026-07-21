@@ -3,14 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZabaCode</title>
+    <title>Zaba.code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <div>
-        <h1>Zaba.code</h1>
-            <p>Sobre</p>
-            <p>Projetos</p>
-            <p>Contato</p>  
-   </div>
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <nav class="navbar">
+        <div class="logo">Zaba.code</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><button class="btn-login" id="btnAbrirLogin">Login</button></li>
+        </ul>
+    </nav>
+
+    <!-- SEÇÃO PRINCIPAL (HERO) -->
+    <section id="home" class="hero">
+        <h1>Toda boa aplicação começa com um roteiro bem escrito.</h1>
+        <p>Sou desenvolvedor full-stack júnior em formação pelo programa +praTi & Codifica, com foco em Java e Spring Boot no back-end e HTML, CSS e JavaScript no front-end. Estou construindo este projeto para colocar em prática, na prática, tudo que venho aprendendo.</p>
+        <button class="btn-cta" onclick="scrollParaSecao('sobre')">SAIBA MAIS &gt;</button>
+    </section>
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section id="sobre" class="sobre">
+        <h2>SOBRE MIM</h2>
+        <div class="sobre-conteudo">
+            <div class="sobre-texto">
+                <p>Olá! Meu nome é [Seu Nome] e estou iniciando minha jornada no mundo da programação.</p>
+                <p>Atualmente estou aprendendo:</p>
+                <ul class="lista-habilidades">
+                    <li>HTML5 e CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Java e Spring Boot</li>
+                    <li>Git e GitHub</li>
+                </ul>
+                <p>Meu objetivo é me tornar um desenvolvedor full-stack completo, criando soluções que fazem diferença na vida das pessoas.</p>
+            </div>
+            <div class="sobre-imagem">
+                <div class="placeholder-foto">
+                    <p>Sua Foto Aqui</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="contato">
+        <h2>CONTATO</h2>
+        <p>Quer entrar em contato? Envie uma mensagem!</p>
+        <form class="form-contato">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="4" required></textarea>
+            <button type="submit" class="btn-enviar">ENVIAR</button>
+        </form>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <p>&copy; 2026 Zaba.code - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- MODAL DE LOGIN -->
+    <div class="modal-overlay" id="modalLogin">
+        <div class="modal">
+            <button class="btn-fechar" id="btnFecharLogin">&times;</button>
+            <h2>LOGIN</h2>
+            <form class="form-login" id="formLogin">
+                <div class="campo-form">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="campo-form">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Sua senha" required>
+                </div>
+                <div class="campo-form checkbox">
+                    <input type="checkbox" id="lembrar">
+                    <label for="lembrar">Lembrar de mim</label>
+                </div>
+                <button type="submit" class="btn-entrar">ENTRAR</button>
+                <p class="link-esqueci"><a href="#">Esqueci minha senha</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
 </body>
 </html>
